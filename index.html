@@ -5,8 +5,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Fairuza | Computer Science Student</title>
-<meta name="description" content="Fairuza's personal portfolio. Bachelor of Computer Science student at UNIMAS and aspiring software developer.">
+<title>Fairuza Begum | Software Developer Portfolio</title>
+
+<meta name="description" content="Fairuza - Software Development Enthusiast | 13 Years of Project Experience.">
 
 <style>
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
@@ -39,6 +40,8 @@ a {
     color: inherit;
 }
 
+/* NAVIGATION */
+
 nav {
     position: sticky;
     top: 0;
@@ -47,7 +50,7 @@ nav {
     justify-content: space-between;
     align-items: center;
     padding: 18px 9%;
-    background: rgba(255,255,255,.94);
+    background: rgba(255,255,255,.96);
     backdrop-filter: blur(12px);
     box-shadow: 0 2px 15px #4935680c;
 }
@@ -60,7 +63,7 @@ nav {
 
 .nav-links {
     display: flex;
-    gap: 25px;
+    gap: 23px;
 }
 
 .nav-links a {
@@ -73,9 +76,11 @@ nav {
     color: var(--purple);
 }
 
+/* HOME */
+
 .hero {
     min-height: 85vh;
-    padding: 90px 9%;
+    padding: 80px 9%;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -88,6 +93,24 @@ nav {
 
 .hero-content {
     max-width: 760px;
+}
+
+.profile-photo {
+    width: 165px;
+    height: 165px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    padding: 6px;
+    background: linear-gradient(135deg, #c6a9ed, #eee5ff);
+    box-shadow: 0 8px 25px #9171c533;
+}
+
+.profile-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid white;
 }
 
 .eyebrow {
@@ -105,11 +128,18 @@ nav {
     font-family: 'Playfair Display', serif;
     font-size: clamp(43px, 7vw, 76px);
     line-height: 1.2;
-    margin-bottom: 18px;
+    margin-bottom: 12px;
 }
 
 .hero h1 span {
     color: var(--purple);
+}
+
+.hero-role {
+    font-size: 21px;
+    color: var(--purple);
+    margin-bottom: 15px;
+    font-weight: 600;
 }
 
 .hero p {
@@ -152,6 +182,8 @@ nav {
     background: white;
 }
 
+/* GENERAL SECTIONS */
+
 section {
     padding: 85px 9%;
 }
@@ -180,6 +212,8 @@ section {
     margin-top: 8px;
 }
 
+/* ABOUT */
+
 .about-content {
     max-width: 760px;
     margin: auto;
@@ -191,8 +225,14 @@ section {
     color: var(--muted);
 }
 
+/* SKILLS AND PROJECTS */
+
 .skills-section {
     background: var(--light);
+}
+
+.projects-section {
+    background: white;
 }
 
 .grid {
@@ -231,10 +271,6 @@ section {
     font-size: 14px;
 }
 
-.projects-section {
-    background: white;
-}
-
 .project-number {
     color: var(--purple);
     font-size: 13px;
@@ -249,6 +285,8 @@ section {
     font-size: 13px;
     font-weight: 700;
 }
+
+/* EDUCATION */
 
 .education-section {
     background: var(--light);
@@ -272,6 +310,8 @@ section {
     color: var(--muted);
     font-size: 14px;
 }
+
+/* CONTACT */
 
 .contact-section {
     text-align: center;
@@ -304,6 +344,8 @@ section {
     color: white;
 }
 
+/* FOOTER */
+
 footer {
     background: #382b4d;
     color: #eee7fa;
@@ -311,6 +353,8 @@ footer {
     padding: 25px;
     font-size: 13px;
 }
+
+/* MOBILE RESPONSIVE */
 
 @media(max-width: 650px) {
     nav {
@@ -365,25 +409,37 @@ footer {
 <header class="hero" id="home">
     <div class="hero-content">
 
+        <div class="profile-photo">
+            <img src="profile.jpg" alt="Fairuza's profile photo">
+        </div>
+
         <div class="eyebrow">
-            ✦ Computer Science Student at UNIMAS
+            ✦ Software Development Enthusiast | 13 Years of Project Experience
         </div>
 
         <h1>Hello, I'm <span>Fairuza!</span></h1>
 
+        <h2 class="hero-role">
+            Full-stack Software Developer
+        </h2>
+
         <p>
-            An aspiring Software Developer passionate about
-            technology, programming and building creative
-            solutions through code. Welcome to my portfolio!
+            I am a dedicated professional with 
+            13 years of experience working on 
+            various projects, passionate about 
+            programming, software development, 
+            and leveraging technology to create 
+            innovative and meaningful solutions 
+            to real-world challenges.
         </p>
 
         <div class="buttons">
             <a href="#projects" class="btn primary">
-                Explore My Projects →
+                View My Projects →
             </a>
 
-            <a href="#about" class="btn secondary">
-                Get to Know Me
+            <a href="#contact" class="btn secondary">
+                Contact Me
             </a>
         </div>
 
@@ -392,6 +448,7 @@ footer {
 
 <!-- ABOUT -->
 <section id="about">
+
     <div class="section-heading">
         <small>Introduction</small>
         <h2>About Me</h2>
@@ -400,26 +457,19 @@ footer {
 
     <div class="about-content">
         <p>
-            Hi! I'm Fairuza, a Bachelor of Computer Science
-            student at Universiti Malaysia Sarawak (UNIMAS).
+           Hello, I'm Fairuza, an experienced and results-driven professional with 13 years of experience contributing to and managing diverse projects. I bring a strong foundation in project coordination, problem-solving, and adaptability, combined with a passion for technology, programming, and software development.
 
-            I have an interest in software development,
-            programming and exploring how technology can
-            solve real-world problems.
+Throughout my professional journey, I have gained valuable experience navigating different project requirements, overcoming challenges, and delivering effective solutions. I am passionate about leveraging technology and continuous learning to enhance my technical capabilities and create innovative solutions to real-world problems.
 
-            I enjoy learning new technologies, improving my
-            technical knowledge and challenging myself
-            through academic and personal projects.
-
-            My goal is to grow into a skilled software
-            developer and contribute to meaningful
-            technology solutions.
+I strive to combine my professional experience, technical knowledge, and creative problem-solving skills to contribute meaningfully to impactful projects and technology-driven initiatives.
         </p>
     </div>
+
 </section>
 
 <!-- SKILLS -->
 <section class="skills-section" id="skills">
+
     <div class="section-heading">
         <small>What I Can Do</small>
         <h2>My Skills</h2>
@@ -430,10 +480,10 @@ footer {
 
         <div class="card">
             <div class="icon">💻</div>
-            <h3>Programming</h3>
+            <h3>Programming Languages</h3>
             <p>
-                Add your programming languages here,
-                such as Python, Java, C or C++.
+                Add your actual programming languages
+                such as .NET, React.js, PHP Laravel, HTML, CSS, JavaScript, C#.
             </p>
         </div>
 
@@ -441,17 +491,35 @@ footer {
             <div class="icon">🌐</div>
             <h3>Web Development</h3>
             <p>
-                Add your web development skills,
-                such as HTML, CSS and JavaScript.
+                HTML, CSS and JavaScript,
+                including responsive website development.
             </p>
         </div>
 
         <div class="card">
             <div class="icon">🗄️</div>
-            <h3>Database</h3>
+            <h3>Database Management</h3>
             <p>
-                Add database technologies you have learned,
+                Add your database technologies,
                 such as MySQL or SQL.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Development Tools</h3>
+            <p>
+                Git, GitHub, VS Code and
+                other development tools you use.
+            </p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🧠</div>
+            <h3>Problem Solving</h3>
+            <p>
+                Logical thinking, algorithm development
+                and analytical skills.
             </p>
         </div>
 
@@ -459,67 +527,78 @@ footer {
             <div class="icon">🤝</div>
             <h3>Soft Skills</h3>
             <p>
-                Communication, teamwork, problem-solving
-                and time management.
+                Teamwork, communication,
+                collaboration and time management.
             </p>
         </div>
 
     </div>
+
 </section>
 
 <!-- PROJECTS -->
 <section class="projects-section" id="projects">
+
     <div class="section-heading">
         <small>My Work</small>
         <h2>Featured Projects</h2>
-        <p>Some of the projects I have worked on.</p>
+        <p>A collection of my academic and personal projects.</p>
     </div>
 
     <div class="grid">
 
         <div class="card">
             <div class="project-number">PROJECT 01</div>
-            <h3>Personal Portfolio Website</h3>
+            <h3>Academic Project 01</h3>
             <p>
-                A personal website built to showcase my
-                background, skills and projects using
-                HTML and CSS.
+                Describe your first university project here.
+                Explain the problem it solves and your role.
             </p>
+            <p><strong>Technologies:</strong> Add your tools</p>
             <a class="project-link"
-               href="https://github.com/fairuza987">
+               href="https://github.com/fairuza987"
+               target="_blank" rel="noopener noreferrer">
                View GitHub →
             </a>
         </div>
 
         <div class="card">
             <div class="project-number">PROJECT 02</div>
-            <h3>Academic Project</h3>
+            <h3>Academic Project 02</h3>
             <p>
-                Replace this description with your university
-                programming assignment or project details.
+                Describe your second academic project,
+                including the features you developed.
             </p>
-            <a class="project-link" href="#contact">
-                Project details →
+            <p><strong>Technologies:</strong> Add your tools</p>
+            <a class="project-link"
+               href="https://github.com/fairuza987"
+               target="_blank" rel="noopener noreferrer">
+               View GitHub →
             </a>
         </div>
 
         <div class="card">
             <div class="project-number">PROJECT 03</div>
-            <h3>Personal Coding Project</h3>
+            <h3>Personal Project</h3>
             <p>
-                Add a project you developed independently
-                to demonstrate your programming knowledge.
+                Showcase a personal project that demonstrates
+                your programming and problem-solving skills.
             </p>
-            <a class="project-link" href="#contact">
-                Project details →
+            <p><strong>Technologies:</strong> Add your tools</p>
+            <a class="project-link"
+               href="https://github.com/fairuza987"
+               target="_blank" rel="noopener noreferrer">
+               View GitHub →
             </a>
         </div>
 
     </div>
+
 </section>
 
 <!-- EDUCATION -->
 <section class="education-section" id="education">
+
     <div class="section-heading">
         <small>My Journey</small>
         <h2>Education</h2>
@@ -527,15 +606,16 @@ footer {
     </div>
 
     <div class="education-card">
-        <h3>Bachelor of Computer Science</h3>
+        <h3>Bachelor of Computer Science (Majoring Multimedia Computing)</h3>
         <p>Universiti Malaysia Sarawak (UNIMAS)</p>
-        <p>Currently pursuing</p>
         <p>Malaysia</p>
     </div>
+
 </section>
 
 <!-- CONTACT -->
 <section class="contact-section" id="contact">
+
     <div class="section-heading">
         <small>Get In Touch</small>
         <h2>Let's Connect!</h2>
@@ -548,8 +628,7 @@ footer {
 
     <div class="contact-links">
 
-        <!-- Replace with your real email -->
-        <a href="mailto:YOUR_EMAIL@example.com">
+        <a href="mailto:fairuzabegum11@gmail.com">
             ✉ Email Me
         </a>
 
@@ -558,18 +637,18 @@ footer {
             GitHub
         </a>
 
-        <!-- Replace with your LinkedIn URL -->
-        <a href="YOUR_LINKEDIN_URL"
+        <a href="https://www.linkedin.com/in/fairuza-begum-saifuddin-059b73126/"
            target="_blank" rel="noopener noreferrer">
             LinkedIn
         </a>
 
     </div>
+
 </section>
 
 <!-- FOOTER -->
 <footer>
-    <p>© 2026 Fairuza | Personal Portfolio</p>
+    <p>© 2026 Fairuza Begum | Personal Portfolio</p>
     <p>Designed with ♡ in lavender and white.</p>
 </footer>
 
