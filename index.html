@@ -4,9 +4,22 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Fairuza | Personal Portfolio</title>
+
+<title>Fairuza | Computer Science Student</title>
+<meta name="description" content="Fairuza's personal portfolio. Bachelor of Computer Science student at UNIMAS and aspiring software developer.">
 
 <style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap');
+
+:root {
+    --purple: #9171c5;
+    --dark: #382b4d;
+    --light: #f8f5ff;
+    --lavender: #eee7fa;
+    --muted: #786d88;
+    --white: #ffffff;
+}
+
 * {
     margin: 0;
     padding: 0;
@@ -15,185 +28,318 @@
 }
 
 body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: #faf9ff;
-    color: #302b40;
+    font-family: 'DM Sans', sans-serif;
+    background: #fcfbff;
+    color: var(--dark);
     line-height: 1.7;
 }
 
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
 nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 20px 8%;
-    background: white;
-    position: sticky;
-    top: 0;
-    z-index: 10;
-    box-shadow: 0 2px 12px #ddd5ee55;
+    padding: 18px 9%;
+    background: rgba(255,255,255,.94);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 2px 15px #4935680c;
 }
 
 .logo {
     font-size: 23px;
-    font-weight: bold;
-    color: #8060bd;
+    font-weight: 700;
+    color: var(--purple);
 }
 
-nav a {
-    text-decoration: none;
-    color: #514762;
-    margin-left: 20px;
-    font-size: 14px;
+.nav-links {
+    display: flex;
+    gap: 25px;
 }
 
-nav a:hover {
-    color: #9975d0;
+.nav-links a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--muted);
+}
+
+.nav-links a:hover {
+    color: var(--purple);
 }
 
 .hero {
     min-height: 85vh;
+    padding: 90px 9%;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
     align-items: center;
+    justify-content: center;
     text-align: center;
-    padding: 60px 20px;
-    background: linear-gradient(135deg, #eee7ff, #fffaff);
+    background:
+        radial-gradient(circle at 15% 20%, #e8ddfa 0, transparent 32%),
+        radial-gradient(circle at 85% 80%, #f0e9fc 0, transparent 30%),
+        #faf8ff;
 }
 
-.hero .tag {
+.hero-content {
+    max-width: 760px;
+}
+
+.eyebrow {
+    display: inline-block;
+    padding: 8px 18px;
     background: white;
-    color: #8060bd;
-    padding: 8px 20px;
+    border: 1px solid #e8def6;
+    color: var(--purple);
     border-radius: 30px;
-    margin-bottom: 20px;
-    font-size: 14px;
+    font-size: 13px;
+    margin-bottom: 25px;
 }
 
 .hero h1 {
-    font-size: clamp(40px, 7vw, 65px);
-    color: #3e3159;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(43px, 7vw, 76px);
     line-height: 1.2;
+    margin-bottom: 18px;
 }
 
 .hero h1 span {
-    color: #9572cf;
+    color: var(--purple);
 }
 
 .hero p {
-    max-width: 550px;
-    margin: 20px 0;
-    color: #71687f;
+    max-width: 590px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 16px;
+}
+
+.buttons {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 13px;
 }
 
 .btn {
     display: inline-block;
-    padding: 12px 25px;
-    background: #9270c9;
-    color: white;
+    padding: 12px 24px;
     border-radius: 30px;
-    text-decoration: none;
-    margin-top: 15px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: .2s;
 }
 
-.btn:hover {
-    background: #7655ad;
+.primary {
+    background: var(--purple);
+    color: white;
+}
+
+.primary:hover {
+    background: #7654ad;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    border: 1px solid #cbb9e5;
+    color: var(--purple);
+    background: white;
 }
 
 section {
-    padding: 80px 10%;
+    padding: 85px 9%;
 }
 
-.section-title {
+.section-heading {
     text-align: center;
-    margin-bottom: 40px;
+    margin-bottom: 42px;
 }
 
-.section-title h2 {
-    font-size: 32px;
-    color: #493866;
+.section-heading small {
+    color: var(--purple);
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
 }
 
-.section-title p {
-    color: #887d98;
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    margin-top: 8px;
 }
 
-.about {
-    max-width: 750px;
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+.about-content {
+    max-width: 760px;
     margin: auto;
+    padding: 35px;
+    background: white;
+    border: 1px solid #eee8f7;
+    border-radius: 20px;
     text-align: center;
-    color: #71687f;
+    color: var(--muted);
 }
 
-.skills-grid, .projects-grid {
+.skills-section {
+    background: var(--light);
+}
+
+.grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
     gap: 20px;
 }
 
 .card {
     background: white;
-    padding: 25px;
+    padding: 28px;
     border-radius: 18px;
-    box-shadow: 0 5px 20px #8c78ad15;
-    transition: 0.3s;
+    border: 1px solid #eee8f7;
+    box-shadow: 0 7px 25px #48356808;
+    transition: .25s;
 }
 
 .card:hover {
     transform: translateY(-5px);
+    box-shadow: 0 12px 28px #48356816;
+}
+
+.card .icon {
+    font-size: 28px;
+    margin-bottom: 12px;
 }
 
 .card h3 {
-    color: #8060bd;
+    color: var(--dark);
+    font-size: 17px;
     margin-bottom: 10px;
 }
 
 .card p {
-    color: #777083;
+    color: var(--muted);
     font-size: 14px;
 }
 
-.projects {
-    background: #f1edfa;
+.projects-section {
+    background: white;
 }
 
-.education {
-    max-width: 750px;
+.project-number {
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.project-link {
+    display: inline-block;
+    margin-top: 16px;
+    color: var(--purple);
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.education-section {
+    background: var(--light);
+}
+
+.education-card {
+    max-width: 700px;
     margin: auto;
-    text-align: center;
+    background: white;
+    border-left: 5px solid var(--purple);
+    padding: 30px;
+    border-radius: 14px;
 }
 
-.contact {
-    text-align: center;
-    background: #eee8fa;
+.education-card h3 {
+    font-size: 20px;
+    margin-bottom: 5px;
 }
 
-.contact p {
-    margin: 12px;
-    color: #665a78;
+.education-card p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact-section {
+    text-align: center;
+    background: #eee7fa;
+}
+
+.contact-section > p {
+    color: var(--muted);
+    margin-bottom: 25px;
+}
+
+.contact-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.contact-links a {
+    background: white;
+    color: var(--purple);
+    padding: 12px 22px;
+    border-radius: 30px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.contact-links a:hover {
+    background: var(--purple);
+    color: white;
 }
 
 footer {
-    background: #3d3152;
-    color: white;
+    background: #382b4d;
+    color: #eee7fa;
     text-align: center;
     padding: 25px;
     font-size: 13px;
 }
 
-@media(max-width: 600px) {
+@media(max-width: 650px) {
     nav {
         flex-direction: column;
         gap: 12px;
+        padding: 15px 5%;
     }
 
-    nav a {
-        margin: 5px;
-        font-size: 12px;
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+    }
+
+    .hero {
+        min-height: 75vh;
+        padding: 65px 7%;
     }
 
     section {
-        padding: 60px 7%;
+        padding: 65px 7%;
+    }
+
+    .section-heading h2 {
+        font-size: 29px;
+    }
+
+    .about-content {
+        padding: 25px;
     }
 }
 </style>
@@ -201,137 +347,230 @@ footer {
 
 <body>
 
+<!-- NAVIGATION -->
 <nav>
     <div class="logo">Fairuza.</div>
-    <div>
+
+    <div class="nav-links">
         <a href="#home">Home</a>
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
         <a href="#contact">Contact</a>
     </div>
 </nav>
 
+<!-- HOME -->
 <header class="hero" id="home">
-    <div class="tag">Welcome to my portfolio ✨</div>
+    <div class="hero-content">
 
-    <h1>Hello, I'm <span>Fairuza!</span></h1>
+        <div class="eyebrow">
+            ✦ Computer Science Student at UNIMAS
+        </div>
 
-    <p>
-        A passionate learner who loves exploring new ideas,
-        developing skills and creating meaningful projects.
-        Welcome to my personal space!
-    </p>
+        <h1>Hello, I'm <span>Fairuza!</span></h1>
 
-    <a href="#projects" class="btn">Explore My Work →</a>
+        <p>
+            An aspiring Software Developer passionate about
+            technology, programming and building creative
+            solutions through code. Welcome to my portfolio!
+        </p>
+
+        <div class="buttons">
+            <a href="#projects" class="btn primary">
+                Explore My Projects →
+            </a>
+
+            <a href="#about" class="btn secondary">
+                Get to Know Me
+            </a>
+        </div>
+
+    </div>
 </header>
 
+<!-- ABOUT -->
 <section id="about">
-    <div class="section-title">
+    <div class="section-heading">
+        <small>Introduction</small>
         <h2>About Me</h2>
-        <p>Get to know me better</p>
+        <p>A little introduction about myself.</p>
     </div>
 
-    <div class="about">
+    <div class="about-content">
         <p>
-            Hi! I'm Fairuza. I am currently a student
-            interested in technology, creativity and personal
-            development. I enjoy learning new things,
-            improving my abilities and challenging myself
-            through different projects.
+            Hi! I'm Fairuza, a Bachelor of Computer Science
+            student at Universiti Malaysia Sarawak (UNIMAS).
 
-            My goal is to continue growing, gain experience
-            and build a successful career.
+            I have an interest in software development,
+            programming and exploring how technology can
+            solve real-world problems.
+
+            I enjoy learning new technologies, improving my
+            technical knowledge and challenging myself
+            through academic and personal projects.
+
+            My goal is to grow into a skilled software
+            developer and contribute to meaningful
+            technology solutions.
         </p>
     </div>
 </section>
 
-<section id="skills">
-    <div class="section-title">
+<!-- SKILLS -->
+<section class="skills-section" id="skills">
+    <div class="section-heading">
+        <small>What I Can Do</small>
         <h2>My Skills</h2>
-        <p>Things I am learning and developing</p>
+        <p>My technical and personal development areas.</p>
     </div>
 
-    <div class="skills-grid">
+    <div class="grid">
+
         <div class="card">
-            <h3>💻 Technical Skills</h3>
-            <p>HTML, CSS, Python and Microsoft Office.</p>
+            <div class="icon">💻</div>
+            <h3>Programming</h3>
+            <p>
+                Add your programming languages here,
+                such as Python, Java, C or C++.
+            </p>
         </div>
 
         <div class="card">
-            <h3>🎨 Creative Skills</h3>
-            <p>Creativity, design and presentation.</p>
+            <div class="icon">🌐</div>
+            <h3>Web Development</h3>
+            <p>
+                Add your web development skills,
+                such as HTML, CSS and JavaScript.
+            </p>
         </div>
 
         <div class="card">
-            <h3>🤝 Soft Skills</h3>
-            <p>Communication, teamwork and leadership.</p>
+            <div class="icon">🗄️</div>
+            <h3>Database</h3>
+            <p>
+                Add database technologies you have learned,
+                such as MySQL or SQL.
+            </p>
         </div>
+
+        <div class="card">
+            <div class="icon">🤝</div>
+            <h3>Soft Skills</h3>
+            <p>
+                Communication, teamwork, problem-solving
+                and time management.
+            </p>
+        </div>
+
     </div>
 </section>
 
-<section class="projects" id="projects">
-    <div class="section-title">
-        <h2>My Projects</h2>
-        <p>A collection of my work and experiences</p>
+<!-- PROJECTS -->
+<section class="projects-section" id="projects">
+    <div class="section-heading">
+        <small>My Work</small>
+        <h2>Featured Projects</h2>
+        <p>Some of the projects I have worked on.</p>
     </div>
 
-    <div class="projects-grid">
+    <div class="grid">
+
         <div class="card">
-            <h3>Project 01</h3>
-            <p>My first project. Add your project description here.</p>
+            <div class="project-number">PROJECT 01</div>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+                A personal website built to showcase my
+                background, skills and projects using
+                HTML and CSS.
+            </p>
+            <a class="project-link"
+               href="https://github.com/fairuza987">
+               View GitHub →
+            </a>
         </div>
 
         <div class="card">
-            <h3>Project 02</h3>
-            <p>Describe another assignment or project here.</p>
+            <div class="project-number">PROJECT 02</div>
+            <h3>Academic Project</h3>
+            <p>
+                Replace this description with your university
+                programming assignment or project details.
+            </p>
+            <a class="project-link" href="#contact">
+                Project details →
+            </a>
         </div>
 
         <div class="card">
-            <h3>Project 03</h3>
-            <p>Showcase your achievements and experience here.</p>
+            <div class="project-number">PROJECT 03</div>
+            <h3>Personal Coding Project</h3>
+            <p>
+                Add a project you developed independently
+                to demonstrate your programming knowledge.
+            </p>
+            <a class="project-link" href="#contact">
+                Project details →
+            </a>
         </div>
+
     </div>
 </section>
 
-<section id="education">
-    <div class="section-title">
+<!-- EDUCATION -->
+<section class="education-section" id="education">
+    <div class="section-heading">
+        <small>My Journey</small>
         <h2>Education</h2>
-        <p>My academic journey</p>
+        <p>My academic background.</p>
     </div>
 
-    <div class="education">
-        <div class="card">
-            <h3>Your School / University</h3>
-            <p>Your course or qualification</p>
-            <p>Year: 2024 – Present</p>
-        </div>
+    <div class="education-card">
+        <h3>Bachelor of Computer Science</h3>
+        <p>Universiti Malaysia Sarawak (UNIMAS)</p>
+        <p>Currently pursuing</p>
+        <p>Malaysia</p>
     </div>
 </section>
 
-<section class="contact" id="contact">
-    <div class="section-title">
+<!-- CONTACT -->
+<section class="contact-section" id="contact">
+    <div class="section-heading">
+        <small>Get In Touch</small>
         <h2>Let's Connect!</h2>
-        <p>I'd love to hear from you.</p>
     </div>
 
-    <p>Email: your-email@example.com</p>
-
     <p>
-        GitHub:
-        <a href="https://github.com/fairuza987">
-            Visit my GitHub
+        Interested in connecting, collaborating or
+        discussing technology? Feel free to reach out!
+    </p>
+
+    <div class="contact-links">
+
+        <!-- Replace with your real email -->
+        <a href="mailto:YOUR_EMAIL@example.com">
+            ✉ Email Me
         </a>
-    </p>
 
-    <p>
-        LinkedIn: Add your LinkedIn profile link
-    </p>
+        <a href="https://github.com/fairuza987"
+           target="_blank" rel="noopener noreferrer">
+            GitHub
+        </a>
+
+        <!-- Replace with your LinkedIn URL -->
+        <a href="YOUR_LINKEDIN_URL"
+           target="_blank" rel="noopener noreferrer">
+            LinkedIn
+        </a>
+
+    </div>
 </section>
 
+<!-- FOOTER -->
 <footer>
     <p>© 2026 Fairuza | Personal Portfolio</p>
-    <p>Made with love ♡</p>
+    <p>Designed with ♡ in lavender and white.</p>
 </footer>
 
 </body>
